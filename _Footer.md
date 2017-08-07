@@ -1,1 +1,1 @@
-Wiki Active Editor: @LiveG-Technologies
+Wiki Active Editor: [@LiveG-Technologies](https://github.com/LiveG-Technologies)
