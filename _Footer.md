@@ -1,1 +1,2 @@
-Wiki Active Editor: [@LiveG-Technologies](https://github.com/LiveG-Technologies)
+Active Editor: [@LiveG-Technologies](https://github.com/LiveG-Technologies)
+Secondary Editor: [@Spannner](https://github.com/Spannner)
