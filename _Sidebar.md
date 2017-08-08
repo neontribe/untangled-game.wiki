@@ -1,6 +1,6 @@
 # Featured page
-![ThePiHut's Nintendo SNES-inspired game controller.](http://sl.uploads.im/2GbSO.jpg)
+![An ADMIN user in the middle of the screen.](http://sk.uploads.im/t/BWDaO.jpg)
 
-[Game Controls](https://github.com/neontribe/untangled-2017/wiki/Game-Controls)
+[ADMIN](https://github.com/neontribe/untangled-2017/wiki/ADMIN)
 
-Game controls are the buttons to press to play a game. Untangled 2017's controls consist of keyboard buttons and game controller buttons.
+ADMIN, made by [@LiveG-Technologies](http://github.com/liveg-technologies/), allows users to have 'superhuman' qualities in Untangled 2017.
