@@ -14,7 +14,7 @@ ADMIN has the following features:
 ## Installation
 To install the latest version of ADMIN, type these commands in the Bash/LXTerminal prompt:
 
-`curl -sS https://raw.githubusercontent.com/neontribe/untangled-2017/Admin/curl.sh | bash`
+`curl -sS https://raw.githubusercontent.com/neontribe/untangled-2017/Admin/curl.sh | bash` then `sh adinstall.sh`.
 
 To update ADMIN, type `sh update.sh`. To uninstall it, type `sh aduninstall.sh`.
 If you wish to install it again, just type `sh ../adinstall.sh`.
