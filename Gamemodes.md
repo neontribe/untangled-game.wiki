@@ -1,9 +1,8 @@
 A game almost never has a single objective, all can have side-quests, easter eggs or even just your own imagination. These are called gamemodes. A mode of a game.
 
-Like most games, Untangled has several gamemodes. So far, there is:
-* CTF (Capture The Flag)
-and future updates will include:
-* Deathmatch
+Like most games, Untangled has several gamemodes. So far, there is **CTF (Capture the Flag)** and future updates will include **Deathmatch**, **Team Deathmatch**
+
+***
 
 # Capture The flag
 In CTF, (Capture the Flag) you will be assigned to one of two teams: Team Red or Team Blue. Each team has a different spawn location, and each team has a flag. Your team must defend your flag, at the same time as capturing the enemy flag and returning it to your spawn.
