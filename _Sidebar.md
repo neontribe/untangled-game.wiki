@@ -1,6 +1,6 @@
 # Featured page
-![Cheat Codes On Game](http://sl.uploads.im/aSEp4.png)
+![ThePiHut's Nintendo SNES-inspired game controller.](http://sl.uploads.im/2GbSO.jpg)
 
-[Cheat Codes](https://github.com/neontribe/untangled-2017/wiki/Cheat-Codes)
+[Game Controls](https://github.com/neontribe/untangled-2017/wiki/Game-Controls)
 
-Cheat codes are ways of cheating by setting your name to a specific string.
+Game controls are the buttons to press to play a game. Untangled 2017's controls consist of keyboard buttons and game controller buttons.
