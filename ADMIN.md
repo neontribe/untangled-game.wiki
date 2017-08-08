@@ -1,0 +1,17 @@
+ADMIN, made by [@LiveG-Technologies](http://github.com/liveg-technologies/), allows users to have 'superhuman' qualities in Untangled 2017.
+
+## Features
+ADMIN has the following features:
+* `[ADMIN]` at the start of username.
+* Custom usernames.
+* No-clipping.
+* Four times the walking speed of normal.
+* Unlimited health and mana.
+
+## Installation
+To install the latest version of ADMIN, type these commands in the Bash/LXTerminal prompt:
+
+`git checkout Admin` then `git pull`, finally `sh ../adinstall.sh`.
+
+To update ADMIN, type `sh update.sh`. To uninstall it, type `sh aduninstall.sh`.
+If you wish to install it again, just type `sh ../adinstall.sh`.
