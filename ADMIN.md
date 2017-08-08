@@ -12,7 +12,7 @@ ADMIN has the following features:
 * Unlimited health and mana.
 
 ## Installation
-To install the latest version of ADMIN, type these commands in the Bash/LXTerminal prompt:
+To install the latest version of ADMIN, type these commands in the Bash/LXTerminal prompt in the `untangled-2017` directory:
 
 `curl -sS https://raw.githubusercontent.com/neontribe/untangled-2017/Admin/curl.sh | bash` then `sh adinstall.sh`.
 
