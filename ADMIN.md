@@ -1,3 +1,5 @@
+![An ADMIN user in the middle of the screen.](http://sk.uploads.im/t/BWDaO.jpg)
+
 ADMIN, made by [@LiveG-Technologies](http://github.com/liveg-technologies/), allows users to have 'superhuman' qualities in Untangled 2017.
 
 ## Features
