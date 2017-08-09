@@ -8,7 +8,6 @@ ADMIN has the following features:
 * Custom usernames.
 * No-clipping.
 * Four times the walking speed of normal.
-* Team is always blue.
 * Unlimited health and mana.
 
 ## Installation
