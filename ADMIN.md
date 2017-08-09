@@ -5,7 +5,7 @@ ADMIN, made by [@LiveG-Technologies](http://github.com/liveg-technologies/), all
 ## Features
 ADMIN has the following features:
 * `[ADMIN]` at the start of username.
-* Custom usernames.
+* Custom usernames with any length.
 * No-clipping.
 * Four times the walking speed of normal.
 * Unlimited health and mana.
